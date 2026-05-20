@@ -1,0 +1,1 @@
+{"version":3,"file":"chatRouter.js","sourceRoot":"","sources":["../../src/router/chatRouter.ts"],"names":[],"mappings":";;;;;AAAA,qCAAgC;AAChC,kFAAyD;AACzD,iFAAwD;AAExD,MAAM,UAAU,GAAG,IAAA,gBAAM,GAAE,CAAA;AAE3B,UAAU,CAAC,GAAG,CAAC,iBAAiB,EAAE,wBAAc,CAAC,cAAc,CAAC,CAAA;AAChE,UAAU,CAAC,GAAG,CAAC,gBAAgB,EAAE,uBAAa,CAAC,KAAK,EAAE,wBAAc,CAAC,gBAAgB,CAAC,CAAA;AAEtF,kBAAe,UAAU,CAAA"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"adminController.d.ts","sourceRoot":"","sources":["../../src/controller/adminController.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,YAAY,EAAE,OAAO,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAA;AAGzD,QAAA,MAAM,eAAe;iBAEA,OAAO,OAAO,QAAQ,QAAQ,YAAY;kBAazC,OAAO,OAAO,QAAQ,QAAQ,YAAY;CAS/D,CAAA;AAED,eAAe,eAAe,CAAA"}
